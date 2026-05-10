@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moodle Scraper</title>
+  <style>
+    :root {
+      --bg: #f4f6f8;
+      --panel: #ffffff;
+      --text: #15202b;
+      --primary: #0b5fff;
+      --danger: #d7263d;
+      --muted: #5f6b7a;
+    }
+
+    body {
+      margin: 0;
+      padding: 14px;
+      width: 290px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .card {
+      background: var(--panel);
+      border-radius: 10px;
+      box-shadow: 0 6px 18px rgba(10, 20, 40, 0.08);
+      padding: 12px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .buttons {
+      display: grid;
+      gap: 8px;
+    }
+
+    button {
+      border: none;
+      border-radius: 8px;
+      padding: 10px;
+      font-size: 13px;
+      cursor: pointer;
+      color: #fff;
+      font-weight: 600;
+      transition: opacity 0.2s ease;
+    }
+
+    button:hover {
+      opacity: 0.9;
+    }
+
+    #startBtn {
+      background: var(--primary);
+    }
+
+    #downloadBtn {
+      background: #1a8f4b;
+    }
+
+    #clearBtn {
+      background: var(--danger);
+    }
+
+    #status {
+      margin-top: 10px;
+      font-size: 12px;
+      color: var(--muted);
+      min-height: 32px;
+      white-space: pre-wrap;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Scraper Examen Moodle</h1>
+
+    <div class="buttons">
+      <button id="startBtn">Iniciar Scraping</button>
+      <button id="downloadBtn">Descargar JSON</button>
+      <button id="clearBtn">Borrar Datos</button>
+    </div>
+
+    <div id="status"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
